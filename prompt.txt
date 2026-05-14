@@ -1,0 +1,20 @@
+prompts used:
+1. Skeleton:
+"playwright python scraper for ekantipur.com. Two empty finctions; 
+scrape_entertainment_news(page) and scrape_cartoon_of_the_day(page)
+main()with sync_playwright,headless=False."
+
+2. Entertainment news:
+"fill scrape_entertainmen_news(page) Inspected the site cards: div.category
+title:h2, image:img.loaded, author:span.author-name
+Return list of 5 articles"
+
+3. Cartoon:
+"fill scrape_cartoon_of_the_day(page) cartoon-slider .swiper-slide-active
+image url from img.src
+title from img.alt
+author: none"
+
+4 main():
+"call the two functions and save output.json
+ensure utf-8 encoding"
